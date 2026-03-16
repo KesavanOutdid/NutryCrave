@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Ogani Template">
+    <meta name="keywords" content="Ogani, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Ogani | Template</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;600;900&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="/assets/css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="/assets/css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="/assets/css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="/assets/css/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="/assets/css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="/assets/css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="/assets/css/style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <!-- Helpers -->
+    <script src="../assets/vendor/js/helpers.js"></script>
+
+    <!--! Template customizer & Theme config files MUST be included after core stylesheets and helpers.js in the <head> section -->
+    <!--? Config:  Mandatory theme config file contain global vars & default theme options, Set your preferred theme option in this file.  -->
+    <script src="../assets/js/config.js"></script>
+
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Js Plugins -->
+    <script src="/assets/js/jquery-3.3.1.min.js"></script>
+    <script src="/assets/js/bootstrap.min.js"></script>
+    <script src="/assets/js/jquery.nice-select.min.js"></script>
+    <script src="/assets/js/jquery-ui.min.js"></script>
+    <script src="/assets/js/jquery.slicknav.js"></script>
+    <script src="/assets/js/mixitup.min.js"></script>
+    <script src="/assets/js/owl.carousel.min.js"></script>
+    <script src="/assets/js/main.js"></script>
+
+    <script>
+        const isAdminPage = window.location.pathname.startsWith('/admin');
+        if (isAdminPage) {
+            const head = document.head;
+
+            // Load CSS files
+            const cssFiles = [
+                "/dashboard/assets/vendor/fonts/boxicons.css",
+                "/dashboard/assets/vendor/css/core.css",
+                "/dashboard/assets/vendor/css/theme-default.css",
+                "/dashboard/assets/css/demo.css",
+                "/dashboard/assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css",
+                "/dashboard/assets/vendor/libs/apex-charts/apex-charts.css",
+                "/dashboard/assets/vendor/css/pages/page-auth.css"
+            ];
+
+            cssFiles.forEach(href => {
+                const link = document.createElement('link');
+                link.rel = "stylesheet";
+                link.href = href;
+                head.appendChild(link);
+            });
+
+            // Load JS files
+            const jsFiles = [
+                "/dashboard/assets/vendor/libs/jquery/jquery.js",
+                "/dashboard/assets/vendor/libs/popper/popper.js",
+                "/dashboard/assets/vendor/js/bootstrap.js",
+                "/dashboard/assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js",
+                "/dashboard/assets/vendor/js/menu.js",
+                "/dashboard/assets/vendor/libs/apex-charts/apexcharts.js",
+                "/dashboard/assets/js/main.js",
+                "/dashboard/assets/js/dashboards-analytics.js"
+            ];
+
+            jsFiles.forEach(src => {
+                const script = document.createElement('script');
+                script.src = src;
+                script.defer = true;
+                head.appendChild(script);
+            });
+        }
+    </script>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+</body>
+
+</html>

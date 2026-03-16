@@ -1,0 +1,22 @@
+# MacOS
+.DS_Store
+
+# Node modules
+BACKEND/node_modules/
+FRONTEND/node_modules/
+node_modules
+
+# Logs
+BACKEND/logs/*.log
+
+# Env files
+BACKEND/.env
+
+node_modules/
+.env
+logs/
+dist/
+build/
+.DS_Store
+
+node_modules/
